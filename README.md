@@ -76,6 +76,14 @@ AI-SQL-Assistant/
 
 ---
 
+## System Architecture
+
+The application follows a client-server architecture where the Streamlit frontend communicates with a FastAPI backend. The backend uses the Groq Llama 3.3 model to generate and explain SQL queries, validates the generated SQL, executes it on a SQLite database, and returns the results to the frontend.
+
+![System Architecture](images/system-architecture.png)
+
+---
+
 ## Running the Application
 
 ### Start the Backend
